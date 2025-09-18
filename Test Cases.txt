@@ -1,0 +1,41 @@
+Test Cases (recommended)
+
+Register/Login
+
+Register alice / pass1
+
+Register alice / pass2 → should fail (duplicate)
+
+Login alice / pass1 → success
+
+Login alice / wrong → fail
+
+Add Course
+
+Add course: CS101 | Intro to Programming | 3 → success
+
+Add same CS101 again → fail (duplicate ID)
+
+Add MTH200 | Calculus II | 4 → success
+
+List
+
+List all courses → Shows CS101, MTH200
+
+Search
+
+Search CS101 → finds CS101
+
+Search calculus → finds MTH200 (case-insensitive substring)
+
+Update
+
+Update CS101 title to Intro to C++, credits to 4 → verify via list/search
+
+Delete
+
+Delete MTH200 → verify it's removed from list and file
+
+Persistence
+
+After operations exit program and re-run, verify courses.txt reflects all changes and courses load correctly.

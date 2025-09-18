@@ -1,0 +1,3 @@
+Common Apps|DIT 110|6
+DIT 310|Internet Technology|3
+DIT400|Object Oriented Programming|2

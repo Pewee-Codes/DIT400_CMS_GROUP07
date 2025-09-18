@@ -1,0 +1,15 @@
+Known Limitations
+
+Passwords are stored in plaintext (acceptable for this assignment, not secure for real apps).
+
+No concurrency/safe-locking on files — don't run multiple instances at once.
+
+No input sanitization beyond simple trimming; '|' character is rejected in course fields because it is used as the delimiter.
+
+All fields are line-based; very large course titles may affect formatting in the console output.
+
+No advanced searching (no regex), only substring case-insensitive.
+
+No classes or dynamic containers were used intentionally per constraints — memory is fixed-size via arrays.
+
+No unit tests are included — testing is manual via console.
